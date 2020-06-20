@@ -1,6 +1,8 @@
 ==Simple Ores==
 [[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.15-revised/src/main/resources/simple_ores.png|frame|SimpleOres Logo]]
 
+[[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.15-revised/images/simpleores_blocks.png]]
+
 [https://simpleores.fandom.com/wiki/SimpleOres_Wiki Original Wiki at fandom.com]  
 
 SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011, and maintained by Sinhika since the big jump from MC 1.17.0 to 1.8.9 and later. The mod centers around being an "ore" mod, adding new metals to the game, with serious a strong focus on balance, which sets it apart from other ore mods. 
@@ -8,6 +10,9 @@ SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011
 As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully supported for looking up crafting, smelting and fusion furnace recipes.  
 
 Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are being supported.  
+
+==Video==
+[https://youtu.be/3UutCHnt5Rw Simple Ores Trailer]
 
 ==About SimpleOres==
 
@@ -17,6 +22,10 @@ Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are
 
 ==Downloads==
 All released versions of the Simple Ores mod can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/simpleores its CurseForge project page]
+
+==Source Code==
+AleXndrTheGr8st, aka Skrallexxy, released Simple Ores as open source code on Github. Sinhika forked it and 
+continued to develop for subsequent versions of Minecraft, at their own GitHub: [https://github.com/Sinhika/SimpleOres2]
 
 ==Credits==
 SimpleOres 2 is entirely developed by AleXndrTheGr8st (up until 1.8.9), however since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
