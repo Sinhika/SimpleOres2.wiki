@@ -12,7 +12,7 @@ As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully suppor
 Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are being supported.  
 
 ==Video==
-[https://youtu.be/3UutCHnt5Rw Simple Ores Trailer]
+[https://youtu.be/3UutCHnt5Rw Simple Ores Trailer on YouTube]
 
 ==About SimpleOres==
 
@@ -24,8 +24,7 @@ Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are
 All released versions of the Simple Ores mod can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/simpleores its CurseForge project page]
 
 ==Source Code==
-AleXndrTheGr8st, aka Skrallexxy, released Simple Ores as open source code on Github. Sinhika forked it and 
-continued to develop for subsequent versions of Minecraft, at their own GitHub: [https://github.com/Sinhika/SimpleOres2]
+AleXndrTheGr8st, aka [https://github.com/Skrallexxx Skrallexxx], released Simple Ores as open source code on Github. Sinhika forked it and continued to develop for subsequent versions of Minecraft, at their own GitHub: [https://github.com/Sinhika/SimpleOres2]
 
 ==Credits==
 SimpleOres 2 is entirely developed by AleXndrTheGr8st (up until 1.8.9), however since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
