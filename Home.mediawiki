@@ -18,3 +18,14 @@ Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are
 ==Downloads==
 All released versions of the Simple Ores mod can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/simpleores its CurseForge project page]
 
+==Credits==
+SimpleOres 2 is entirely developed by AleXndrTheGr8st (up until 1.8.9), however since becoming OpenSource there have been some very helpful people who have submitted code that has been used as a basis, whether large or small, for new SimpleOres features. These people (in no particular order) are:
+*[http://www.minecraftforum.net/user/2207498-zot201/ zot201] (A HUGE amount of help with the Fusion Furnace).
+*[https://github.com/sadris sadris] (Ore Dictionary support for the Fusion Furnace).
+*[http://www.minecraftforum.net/user/2319631-akkamaddi/ akkamaddi] (Inspired the creation of the Plugin API for SimpleOres 2, and has become a close developer for SimpleOres plugins).
+
+Also worth mentioning are the dozens of people who assisted with odd bits of code here and there, whether they know it or not.
+
+Sinhika took over maintenance and development from Minecraft 1.8.9 onwards.
+
+A huge thank-you is also necessary for all the people who helped with localisations, allowing SimpleOres 2 to be used with different languages all over the globe.
