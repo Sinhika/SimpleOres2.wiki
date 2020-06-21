@@ -18,3 +18,12 @@
 |-
 | Copper !! 1 !! 185 !! 4.0 !! 1 || 8.0 !! copper ingot
 |}
+
+==Armor==
+{|
+! !! !! !! !! Defense
+|-
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Chest !! Legs !! Head
+|-
+| Copper !! 8 !! 8 !! 0.0 !! 1 !! 2 !! 3 !! 2
+|}
