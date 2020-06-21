@@ -1,10 +1,10 @@
 ==Ores==
 {|
-!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins/Chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
-| Copper Ore || 1 || 1.7 || 3.0 || 0 || 15 || 7 || 40 - 128 || itself\
+| Copper Ore || 1 || 1.7 || 3.0 || 0 || 15 || 7 || 40 - 128 || itself
 |-
-| Tin Ore || 1 || 3.0 || 3.0 || 0 || 
+| Tin Ore || 1 || 3.0 || 3.0 || 0 || 10 || 7 || 20 - 70 || itself
 |-
 | Mythril Ore || 2 || 4.0 || 3.0 || 0 ||
 |-
@@ -22,11 +22,11 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 |-
 | Tin Block || 0 || 4.0 || 6.0 || 0 || itself
 |-
-| Mythril Block || 0 || 7.0 || 6.0 || itself
+| Mythril Block || 0 || 7.0 || 6.0 || 0 || itself
 |-
-| Adamantium Block || 0 || 7.0 || 12.0 || itself
+| Adamantium Block || 0 || 7.0 || 12.0 || 0 || itself
 |-
-| Onyx Block || 0 || 20.0 || 100.0 || itself
+| Onyx Block || 0 || 20.0 || 100.0 || 0 || itself
 |}
 
 ==Tools==
