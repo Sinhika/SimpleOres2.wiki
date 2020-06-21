@@ -1,0 +1,6 @@
+==Ores==
+{|
+!Ore !! Mining Level !! Blast Resistance !! Luminance !! Spawn Rate !! Max Vein Size !! Min - Max Spawn Height !! Drops
+|+
+| Copper Ore || stone pick || 15 || 0 || 15 || 7 || 40 - 128
+|}
