@@ -1,6 +1,13 @@
 ==Ores==
 {|
-!Ore !! Mining Level !! Blast Resistance !! Luminance !! Spawn Rate !! Max Vein Size !! Min - Max Spawn Height !! Drops
-|+
-| Copper Ore || stone pick || 15 || 0 || 15 || 7 || 40 - 128
+!Ore !! Mining Level !! Hardness !! Blast Resistance !! Luminance !! Veins/Chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+|-
+| Copper Ore || stone pick || 1.7 || 3.0 || 0 || 15 || 7 || 40 - 128 || itself
+|}
+
+==Blocks==
+{|
+!Block !! Mining Level !! Hardness !! Blast Resistance !! Luminance !! Drops
+|-
+| Copper Block || wooden pick || 3.0 || 6.0 || 0 || itself
 |}
