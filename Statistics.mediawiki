@@ -16,7 +16,7 @@
 {|
 ! Material !! Harvest Level !! Uses !! Efficiency !! Attk Dmg !! Enchantability !! Repair Material
 |-
-| Copper !! 1 !! 185 !! 4.0 !! 1 || 8.0 !! copper ingot
+| Copper || 1 || 185 || 4.0 || 1 || 8.0 || copper ingot
 |}
 
 ==Armor==
@@ -25,5 +25,5 @@
 |-
 ! Material !! Durability !! Enchantability !! Toughness !! Feet !! Chest !! Legs !! Head
 |-
-| Copper !! 8 !! 8 !! 0.0 !! 1 !! 2 !! 3 !! 2
+| Copper || 8 || 8 || 0.0 || 1 || 2 || 3 || 2
 |}
