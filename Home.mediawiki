@@ -1,7 +1,7 @@
 ==Simple Ores==
 [[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.15-revised/src/main/resources/simple_ores.png|frame|SimpleOres Logo]]   
 
-[https://simpleores.fandom.com/wiki/SimpleOres_Wiki Original Wiki at fandom.com] is prettier and more complete; this one is more up-to-date. I have created this somewhat duplicate wiki because I don't trust fandom.com not to implode and take all our info with it someday, or decide to charge for external links one day, like PhotoBucket did, breaking a zillion image links around the web -- *Sinhika*  
+[https://simpleores.fandom.com/wiki/SimpleOres_Wiki Original Wiki at fandom.com] is prettier and more complete; this one is more up-to-date. I have created this somewhat duplicate wiki because I don't trust fandom.com not to implode and take all our info with it someday, or decide to charge for external links one day, like PhotoBucket did, breaking a zillion image links around the web -- _Sinhika_  
 
 [[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.15-revised/images/simpleores_blocks.png]]  
 
