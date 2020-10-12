@@ -33,6 +33,7 @@ SimpleOres 2 is entirely developed by AleXndrTheGr8st (up until 1.8.9), however 
 *[http://www.minecraftforum.net/user/2319631-akkamaddi/ akkamaddi] (Inspired the creation of the Plugin API for SimpleOres 2, and has become a close developer for SimpleOres plugins).
 *[https://www.curseforge.com/members/sinhika/projects Sinhika] took over maintenance and development from Minecraft 1.8.9 onwards.
 * Draco18s and the Forge Discord chat, who helped Sinhika figure out loot modifiers to make modded shears work in 1.15.2 & 1.14.4.
+* Thombias provided new textures for 1.14.4 and above, that fit the new Minecraft art style.
 
 Also worth mentioning are the dozens of people who assisted with odd bits of code here and there, whether they know it or not.
 
