@@ -9,7 +9,7 @@ SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011
 
 As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully supported for looking up crafting, smelting and fusion furnace recipes.  
 
-Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are being supported.  
+Currently, only Minecraft 1.16.5 and 1.18.1 versions of SimpleOres and add-ons are being supported, and 1.16.5 support is being phased out as fast as I can port mods to 1.18.1.
 
 ==Video==
 [https://youtu.be/3UutCHnt5Rw Simple Ores Trailer on YouTube]
@@ -21,7 +21,7 @@ Currently, only Minecraft 1.14.4 & 1.15.2 versions of SimpleOres and add-ons are
 "''In July of 2013, I decided it was time to take the next step with SimpleOres 2. Despite striking out against the idea of its name somewhat, I added in a "Fusion" system to the mod, which allowed the creation of 3 alloys. A heap of other new features were added, some simply cosmetic. The mod got bigger, and possibly more complicated, but hopefully it will still be fairly easy to just jump in and play. Many of the recipes follow the style of Vanilla recipes, and nothing drastically changes the feel of the game, being more of an extension rather than a makeover.''" -- AleXndrTheGr8st  
 
 ==Downloads==
-All released versions of the Simple Ores mod can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/simpleores its CurseForge project page]
+All released versions of the Simple Ores mod can be downloaded from [https://www.curseforge.com/minecraft/mc-mods/simpleores its CurseForge project page]. I would not trust versions from other Minecraft sites; I have no idea what's really in them and neither do you.
 
 ==Source Code==
 AleXndrTheGr8st, aka [https://github.com/Skrallexxx Skrallexxx], released Simple Ores as open source code on Github. Sinhika forked it and continued to develop for subsequent versions of Minecraft, at their own GitHub: [https://github.com/Sinhika/SimpleOres2]
