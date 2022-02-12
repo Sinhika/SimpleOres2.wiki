@@ -16,16 +16,15 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Copper Block || 0 || 3.0 || 6.0 || 0 || itself
+| Tin Block || 1 || 4.0 || 6.0 || 0 || itself
 |-
-| Tin Block || 0 || 4.0 || 6.0 || 0 || itself
+| Mythril Block || 2 || 7.0 || 6.0 || 0 || itself
 |-
-| Mythril Block || 0 || 7.0 || 6.0 || 0 || itself
+| Adamantium Block || 2 || 7.0 || 12.0 || 0 || itself
 |-
-| Adamantium Block || 0 || 7.0 || 12.0 || 0 || itself
-|-
-| Onyx Block || 0 || 20.0 || 100.0 || 0 || itself
+| Onyx Block || 3 || 20.0 || 100.0 || 0 || itself
 |}
+Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
 ==Tools==
 {|
@@ -46,7 +45,7 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 ! !! !! !! !! colspan="4" | Defense
 |-
-! Material !! Durability !! Enchantability !! Toughness !! Feet !! Chest !! Legs !! Head
+! Material !! Durability !! Enchantability !! Toughness !! Feet !! Legs !! Chest !! Head
 |-
 | Copper || 8 || 8 || 0.0 || 1 || 2 || 3 || 2
 |-
