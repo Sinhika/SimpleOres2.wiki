@@ -2,15 +2,13 @@
 {|
 !Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
-| Copper Ore || 1 || 1.7 || 3.0 || 0 || 25 || 7 || 40 - 128 || itself
+| Tin Ore || 1 || 3.0 || 3.0 || 0 || 20 || 7 || 0 to 72 and 44 to 84 || 1-3 Raw Tin
 |-
-| Tin Ore || 1 || 3.0 || 3.0 || 0 || 20 || 7 || 20 - 90 || itself
+| Mythril Ore || 2 || 4.0 || 3.0 || 0 || 8 || 4 || -63 to 32 and -63 to 35 || 1 Raw Mythril
 |-
-| Mythril Ore || 2 || 4.0 || 3.0 || 0 || 8 || 4 || 1 - 35 || itself
+| Adamantium Ore || 2 || 5.0 || 3.0 || 0 || 4 || 4 || -63 to -16 and -63 to 20 || 1 Raw Adamantium
 |-
-| Adamantium Ore || 2 || 5.0 || 3.0 || 0 || 4 || 4 || 1 - 20 || itself
-|-
-| Onyx Ore || 3 || 7.0 || 3.0 || 0 || 5 || 7 || 1 - 128 || onyx gem
+| Onyx Ore || 3 || 7.0 || 3.0 || 0 || 5 || 4 || 1 - 128 || 1 onyx gem
 |}  
 Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
 
