@@ -7,7 +7,7 @@
 
 SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011, and maintained by Sinhika since the big jump from MC 1.17.0 to 1.8.9 and later. The mod centers around being an "ore" mod, adding new metals to the game, with serious a strong focus on balance, which sets it apart from other ore mods. 
 
-[[https://github.com/Sinhika/SimpleOres2/blob/1.18/images/DeepslateRawOres.png?raw=true]]
+[[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.18/images/DeepslateRawOres.png|310x415px]]
 
 As of Minecraft 1.11 versions and later, JEI (Just Enough Items) is fully supported for looking up crafting, smelting and fusion furnace recipes.  
 
