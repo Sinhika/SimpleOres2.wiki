@@ -1,4 +1,4 @@
-Pressure plates for each of the SimpleOres2 materials have been added as of 1.18.2-TBD.
+Pressure plates for each of the SimpleOres2 materials have been added as of 1.18.2-TODO.
 
 ## Copper Pressure Plate
 
@@ -12,13 +12,15 @@ TODO
 
 ## Tin Pressure Plate
 
-Acts just like a vanilla light weighted pressure plate.
+Tin is about as light and bendable as copper, though somewhat less conductive. Acts just like a vanilla light weighted pressure plate, which is to say it counts all entities that land on it.
 
 ### Recipe
 
 TODO
 
 ## Mythril Pressure Plate
+
+Mythril is more rigid than copper, though still light weight, and sensitive to magic (highly enchantable). Thus, it can be used to make a weighted pressure plate that distinguishes between magic-laden Players and normal mobs.
 
 Acts like an intermediate weighted pressure plate that only counts mob entities (i.e., class Mob). By 'intermediate weighted pressure plate', we mean it counts entities in groups of 5, unlike heavy weighted pressure plates, which count by tens. E.g., 1-5 mobs on a mythril pressure plate will send a signal of strength 1; 6-10 send strength 2, etc.
 
@@ -27,3 +29,21 @@ Acts like an intermediate weighted pressure plate that only counts mob entities 
 TODO
 
 ## Adamantium Pressure Plate
+
+Adamantium is neither magically sensitive nor as good a conductor as copper, but it is not as heavy as gold.
+
+Acts like an intermediate weighted pressure plate (counts by fives) that detects all entities that land on it.
+
+### Recipe
+
+TODO
+
+## Onyx Pressure Plate
+
+Onyx often seems perverse, hiding from the player trying to find it in the Nether. It's a precious stone of the Nether, and tainted with the dark magic of that realm. It is very rigid, like stone.
+
+Acts like a stone pressure plate that detects ONLY players.
+
+### Recipe
+
+TODO
