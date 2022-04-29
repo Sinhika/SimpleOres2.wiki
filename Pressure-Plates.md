@@ -1,4 +1,4 @@
-Pressure plates for each of the SimpleOres2 materials have been added as of 1.18.2-TODO.
+Pressure plates for each of the SimpleOres2 materials have been added as of 1.18.2-4.1.2.0.
 
 ## Copper Pressure Plate
 
@@ -8,7 +8,7 @@ Acts much like a vanilla light weighted pressure plate, except that it only coun
 
 ### Recipe
 
-TODO
+2 copper ingots => copper pressure plate.
 
 ## Tin Pressure Plate
 
@@ -16,7 +16,7 @@ Tin is about as light and bendable as copper, though somewhat less conductive. A
 
 ### Recipe
 
-TODO
+2 tin ingots => tin pressure plate.
 
 ## Mythril Pressure Plate
 
@@ -26,7 +26,7 @@ Acts like an intermediate weighted pressure plate that only counts mob entities 
 
 ### Recipe
 
-TODO
+2 mythril ingots => mythril pressure plate.
 
 ## Adamantium Pressure Plate
 
@@ -36,7 +36,7 @@ Acts like an intermediate weighted pressure plate (counts by fives) that detects
 
 ### Recipe
 
-TODO
+2 adamantium ingots => adamantium pressure plate.
 
 ## Onyx Pressure Plate
 
@@ -46,4 +46,4 @@ Acts like a stone pressure plate that detects ONLY players.
 
 ### Recipe
 
-TODO
+2 onxy gems => onyx pressure plate.
