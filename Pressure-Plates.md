@@ -46,4 +46,4 @@ Acts like a stone pressure plate that detects ONLY players.
 
 ### Recipe
 
-2 onxy gems => onyx pressure plate.
+2 onyx gems => onyx pressure plate.
