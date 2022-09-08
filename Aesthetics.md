@@ -12,3 +12,5 @@ The original (pre 1.17.1) copper aesthetics have been mostly replaced by vanilla
 ![Non-copper SimpleOres aesthetic blocks](https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.18/images/SimpleOresAesthetics.png)
 
 Blocks include brick blocks, brick stairs, brick slabs, doors, and bars.
+
+![Non-copper SimpleOres aesthic blocks, post 1.18](https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.19/images/SimpleOresAestheticsPost1_17.png)
