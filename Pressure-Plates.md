@@ -1,7 +1,6 @@
 Pressure plates for each of the SimpleOres2 materials have been added as of 1.18.2-4.1.2.0.
 
-### Pressure Plates and Doors
-![Pressure Plates and Doors](https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.19/images/doors_pressure_plates.png)
+![Pressure Plates and Doors](https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.19/images/doors_pressure_plates.png "Pressure Plates and Doors")
 
 ## Copper Pressure Plate
 
