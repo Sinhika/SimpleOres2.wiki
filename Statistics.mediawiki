@@ -41,6 +41,15 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 | Onyx || 4 || 3280 || 10.0 || 5.0 || 15 || onyx gem
 |}
 
+==Bows==
+{|
+! Material !! Uses !! Special Features !! Repair Material
+|-
+| Mythril || 750 || Power 2, % chance of Infinity  || mythril rod
+|-
+| Onyx || 1000 || Power 2, Flaming Arrows || onyx rod
+|}
+
 ==Armor==
 {|
 ! !! !! !! !! colspan="4" | Defense
