@@ -5,7 +5,7 @@
 
 [[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.18/images/New_simpleores_blocks.png]]  
 
-SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011, and maintained by Sinhika since the big jump from MC 1.17.0 to 1.8.9 and later. The mod centers around being an "ore" mod, adding new metals to the game, with serious a strong focus on balance, which sets it apart from other ore mods. 
+SimpleOres 2 is a Minecraft mod developed by AleXndrTheGr8st since December 2011, and maintained by Sinhika since the big jump from MC 1.7.10 to 1.8.9 and later. The mod centers around being an "ore" mod, adding new metals to the game, with serious a strong focus on balance, which sets it apart from other ore mods. 
 
 [[https://raw.githubusercontent.com/Sinhika/SimpleOres2/1.18/images/DeepslateRawOres.png]]
 
