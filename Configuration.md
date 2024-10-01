@@ -2,11 +2,16 @@ In general, most settings are fine as is, and should only be tweaked if you are 
 
 # Changeable via Config File
 
+## simpleores-startup.toml
 * Should mod loot be added to chests? true or false.
 * show test bucket? Normally false, this exists for testing new bucket textures.
 * Armor stats - shouldn't need changing by the average user.
 * Weapon/Tool stats - shouldn't need changing by the average user.
 * Copper Bucket parameters: allow milking?, melting temperature (default 1000 means lava melts it), burn user temperature (disabled)
+
+## simpleores-client.toml
+* scaled zoom when drawing mythril bow
+* scaled zoom when drawing onyx bow 
 
 # Changeable via Data Packs
 
